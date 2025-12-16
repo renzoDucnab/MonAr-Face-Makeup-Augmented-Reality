@@ -1,0 +1,4 @@
+//plugins/camera_deep_ar_0.0.2+3/android/setting.gradle
+
+//include ':deepar'
+rootProject.name = 'camera_deep_ar'
